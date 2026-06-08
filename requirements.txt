@@ -1,5 +1,5 @@
 grpcio==1.80.0
-grpcio-tools==1.80.0
+grpcio-tools==1.81.0
 protobuf==6.33.6
 pytest==7.4.3
 ruff==0.15.8
